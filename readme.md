@@ -16,4 +16,5 @@ An extension beyond 2D toy data is planned, i.e., a compact CIFAR example inspir
 
 - **Maximum likelihood:** Chen et al., [Neural Ordinary Differential Equations](https://arxiv.org/abs/1806.07366) (2018).
 - **Flow matching:** Lipman et al., [Flow Matching for Generative Modeling](https://arxiv.org/abs/2210.02747) (2023).
-- **Rectified flow:** Liu et al., [Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow](https://arxiv.org/abs/2209.03003) (2022).
+- **Stochastic interpolants (related):** Albergo & Vanden-Eijnden, [Building Normalizing Flows with Stochastic Interpolants](https://arxiv.org/abs/2209.15571) (2023).
+- **Rectified flow:** Liu et al., [Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow](https://arxiv.org/abs/2209.03003) (2023).
