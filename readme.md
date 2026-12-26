@@ -8,7 +8,7 @@ An extension beyond 2D toy data is planned, i.e., a compact CIFAR example inspir
   <tr>
     <td align="center"><strong>Maximum likelihood</strong><br><img src="figures/cnf_maximum_likelihood.gif" alt="Maximum likelihood flow animation" width="300"></td>
     <td align="center"><strong>Flow matching</strong><br><img src="figures/cnf_flow_matching.gif" alt="Flow matching animation" width="300"></td>
-    <td align="center"><strong>Rectified flow</strong><br><img src="figures/cnf_rectified_flow.gif" alt="Rectified flow animation" width="300"></td>
+    <td align="center"><strong>Rectified flow (Reflow)</strong><br><img src="figures/cnf_rectified_flow.gif" alt="Rectified flow animation" width="300"></td>
   </tr>
 </table>
 
